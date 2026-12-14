@@ -15,6 +15,14 @@ The first version of my personal portfolio, built with Next.js. Kept here for re
 - Three.js (react-three-fiber + drei) for 3D scenes
 - GSAP animations
 
+## What this version explores
+
+- **3D on the web:** Three.js with React Three Fiber and Drei.
+- **Motion:** GSAP and Framer Motion are part of this version’s toolset.
+- **Structure:** The [Next.js page](app/page.tsx) is the entry point, with TypeScript for the application and Tailwind CSS for styling.
+
+This is the first version, kept for reference. The current portfolio uses a different stack and is maintained [in its own repository](https://github.com/3bdomos2afa/3bdomos2afa.github.io).
+
 ## Run locally
 
 ```bash
