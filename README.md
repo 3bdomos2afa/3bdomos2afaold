@@ -1,5 +1,7 @@
 # Old Portfolio
 
+> [Illustrated case study](https://github.com/3bdomos2afa/3bdomos2afa/blob/main/work/first-portfolio.md): what the project does, implementation choices and links into the source.
+
 ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 The first version of my personal portfolio, built with Next.js. Kept here for reference. My current portfolio lives at [3bdomos2afa.github.io](https://3bdomos2afa.github.io).
